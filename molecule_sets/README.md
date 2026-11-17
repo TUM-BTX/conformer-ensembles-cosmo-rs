@@ -5,8 +5,8 @@ for the experimental LLE data.
 
 | File | Entries | Used for |
 |---|---|---|
-| `initial_molecule_database.json` | 2569 | All molecules collected from the databases listed below. |
-| `conformer_generation_comparison_molecules.json` | 2434 | Molecules from the initial database used to compare conformer generation methods. |
+| `initial_molecule_database.json` | 2551 | All compounds in the experimental systems of the databases listed below. |
+| `conf_gen_comparison_molecules.json` | 2430 | Molecules of the initial database with a conformer ensemble from all three methods (COSMOconf, CRENSO, GNNImplicitSolvent), used to compare the methods. |
 | `gnnimplicitsolvent_molecules.json` | 127 | Molecules used for the GNNImplicitSolvent calculations. |
 | `crenso_solvents_molecules.json` | 48 | Molecules used to compare CREST and CENSO solvent combinations. |
 | `lle_nist_references.json` | 259 | References for the experimental LLE data from NIST. |
