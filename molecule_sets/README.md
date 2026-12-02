@@ -7,12 +7,12 @@ for the experimental LLE data.
 |---|---|---|
 | `initial_molecule_database.json` | 2551 | All compounds in the experimental systems of the databases listed below. |
 | `conf_gen_comparison_molecules.json` | 2430 | Molecules of the initial database with a conformer ensemble from all three methods (COSMOconf, CRENSO, GNNImplicitSolvent), used to compare the methods. |
-| `gnnimplicitsolvent_molecules.json` | 127 | Molecules used for the GNNImplicitSolvent calculations. |
+| `gnnimplicitsolvent_molecules.json` | 127 | Molecules used to select the 12 GNNImplicitSolvent solvents (greedy set cover, SI Section B.4). |
 | `crenso_solvents_molecules.json` | 48 | Molecules used to compare CREST and CENSO solvent combinations. |
 | `lle_nist_references.json` | 259 | References for the experimental LLE data from NIST. |
 
-The GNNImplicitSolvent and CRENSO solvent lists were prepared separately. They
-are not subsets of the initial database.
+The GNNImplicitSolvent and CRENSO solvent lists were prepared separately and
+contain molecules that are not in the initial database.
 
 ## Format
 
@@ -36,7 +36,10 @@ which gives the number of sources.
 The initial database includes molecules from:
 
 `CompSol_Pure_298K`, `FlexiSol`, `FreeSolv`, `CompSol_Binary_298.15K`,
-`Klamt1998`, `LLE_NIST`, `ReSCoSS`, and `SAMPL0`–`SAMPL9`.
+`Klamt1998`, `LLE_NIST`, `ReSCoSS`, and `SAMPL0`–`SAMPL4`, `SAMPL6`, `SAMPL7`
+and `SAMPL9`. SAMPL5 and SAMPL8 were not used, because they contain only
+distribution coefficients. In the paper, `CompSol_Pure_298K` is called
+CompSol_self and `CompSol_Binary_298.15K` is called CompSol_binary.
 
 ## References file
 

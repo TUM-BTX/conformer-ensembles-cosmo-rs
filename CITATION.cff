@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this code or the molecule sets, please cite the accompanying paper."
+title: "conformer-ensembles-cosmo-rs"
+type: software
+license: MIT
+repository-code: "https://github.com/TUM-BTX/conformer-ensembles-cosmo-rs"
+authors:
+  - family-names: "Otárola-Sepúlveda"
+    given-names: "Joaquín"
+  - family-names: "Joos"
+    given-names: "Ilah"
+  - family-names: "Lauwaert"
+    given-names: "Jeroen"
+  - family-names: "Smirnova"
+    given-names: "Irina"
+  - family-names: "Müller"
+    given-names: "Simon"
+  - family-names: "Minceva"
+    given-names: "Mirjana"
+preferred-citation:
+  type: article
+  title: "The effect of conformer ensembles and their generation method on COSMO-RS predictions of phase equilibria"
+  authors:
+    - family-names: "Otárola-Sepúlveda"
+      given-names: "Joaquín"
+    - family-names: "Joos"
+      given-names: "Ilah"
+    - family-names: "Lauwaert"
+      given-names: "Jeroen"
+    - family-names: "Smirnova"
+      given-names: "Irina"
+    - family-names: "Müller"
+      given-names: "Simon"
+    - family-names: "Minceva"
+      given-names: "Mirjana"
+  journal: "Journal of Chemical Theory and Computation"
+  status: submitted
