@@ -1,0 +1,32 @@
+{
+  "upload_type": "software",
+  "title": "conformer-ensembles-cosmo-rs: code for \"The effect of conformer ensembles and their generation method on COSMO-RS predictions of phase equilibria\"",
+  "description": "Code used in the paper \"The effect of conformer ensembles and their generation method on COSMO-RS predictions of phase equilibria\": conformer ensemble generation with CRENSO and GNNImplicitSolvent, sigma-profile clustering, DFT refinement with COSMOconf, COSMOtherm calculations of solvation free energies, partition coefficients and liquid-liquid equilibria, and the intramolecular hydrogen-bond coverage of conformer ensembles. The data are in a separate Zenodo record.",
+  "creators": [
+    {"name": "Otárola-Sepúlveda, Joaquín", "affiliation": "Technical University of Munich", "orcid": "0009-0007-9105-5451"},
+    {"name": "Joos, Ilah", "affiliation": "Ghent University", "orcid": "0000-0002-4305-9825"},
+    {"name": "Lauwaert, Jeroen", "affiliation": "Ghent University", "orcid": "0000-0003-2781-3477"},
+    {"name": "Smirnova, Irina", "affiliation": "Hamburg University of Technology", "orcid": "0000-0003-4503-4039"},
+    {"name": "Müller, Simon", "affiliation": "Hamburg University of Technology", "orcid": "0000-0003-1684-6994"},
+    {"name": "Minceva, Mirjana", "affiliation": "Technical University of Munich", "orcid": "0000-0001-9820-7410"}
+  ],
+  "license": "MIT",
+  "keywords": [
+    "COSMO-RS",
+    "COSMOtherm",
+    "conformer ensembles",
+    "CREST",
+    "CENSO",
+    "GNNImplicitSolvent",
+    "solvation free energy",
+    "partition coefficient",
+    "liquid-liquid equilibrium"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24829454",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    }
+  ]
+}
