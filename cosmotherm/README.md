@@ -18,22 +18,22 @@ python run_cosmotherm.py data/FreeSolv cosmo_files/CRENSO results/FreeSolv_CRENS
 
 ## Input
 
-- **Systems**: one JSON file per system, as in the data set folders on Zenodo
+- Systems: one JSON file per system, as in the data set folders on Zenodo
   (`systype`, `cmpDBkeys` with the solute first, `T` in K, compositions as mole fractions and the
   experimental value).
-- **COSMO files**: one folder per molecule, `<key>_<name>` (e.g. `C2H6O_001_ethanol`, water is
+- COSMO files: one folder per molecule, `<key>_<name>` (e.g. `C2H6O_001_ethanol`, water is
   `H2O`), with `COSMO_TZVPD_FINE/*.cosmo` and `energy_TZVPD_FINE/*.energy`, as written by
   COSMOconf (see ../refinement). Tautomers of a molecule are in folders
   `<key>_<name>_tautomer_<n>`. The COSMO files are not distributed, because they come from
   licensed software; ../refinement describes how to compute them.
-- **Volume quotients** (`volume_quotients.json`): the measured molar volume ratio of the two
+- Volume quotients (`volume_quotients.json`): the measured molar volume ratio of the two
   phases of a log K solvent pair. Systems without one get the COSMOtherm estimate.
 
 ## CE and LEC
 
-- **CE**: all conformers of the molecule and of its tautomers enter COSMOtherm as one compound,
+- CE: all conformers of the molecule and of its tautomers enter COSMOtherm as one compound,
   without weight factors; COSMOtherm weights them by their free energies in each phase.
-- **LEC**: only the conformer with the lowest COSMO energy (`Total energy` in the .cosmo file)
+- LEC: only the conformer with the lowest COSMO energy (`Total energy` in the .cosmo file)
   of the molecule itself, without tautomers.
 
 Each conformer gets the gas-phase energy of its `.energy` file. For LLE, the partition

@@ -15,20 +15,20 @@ python ihb_sites.py "OC(=O)c1ccccc1O" salicylic_acid_R.json crenso_ensemble.xyz 
 
 ## Method
 
-- **Candidate sites**: a donor with H and an acceptor, 3 to 10 bonds apart. Donors and acceptors
+- Candidate sites: a donor with H and an acceptor, 3 to 10 bonds apart. Donors and acceptors
   come from the RDKit feature definitions, plus aliphatic amine and nitrile N and C-bound Cl, Br
   and I as acceptors.
-- **Formed intra-HB**: D...A <= 3.5 A, H...A <= 2.5 A and D-H...A >= 100 degrees. For Cl, Br and
+- Formed intra-HB: D...A <= 3.5 A, H...A <= 2.5 A and D-H...A >= 100 degrees. For Cl, Br and
   I acceptors, the distance limits are the sums of the van der Waals radii with the offsets that
   give 2.5 A and 3.5 A for O.
-- **Labels**: the atoms are labelled with the symmetry classes of the SMILES, so symmetry-
+- Labels: the atoms are labelled with the symmetry classes of the SMILES, so symmetry-
   equivalent sites count once and every ensemble of a molecule uses the same site names. The
   bonds of an ensemble are perceived from its first conformer.
-- **Reference set R** (`reference_set.py`): each candidate site is pulled closed in MMFF94 and
+- Reference set R (`reference_set.py`): each candidate site is pulled closed in MMFF94 and
   then optimised with GFN2-xTB, first with a constraint and then freely. The site belongs to R
   if the intra-HB survives the free optimisation within 10 kcal/mol of the lowest energy found.
   The steps and settings are listed at the top of the file.
-- **Coverage**: |F & R| / |R|, with F the sites formed in at least one conformer. The conformers
+- Coverage: |F & R| / |R|, with F the sites formed in at least one conformer. The conformers
   are used as they are, without optimisation. Molecules with an empty R have no coverage.
 
 The ensembles of the paper are the CRENSO and GNNImplicitSolvent inputs of the sigma clustering

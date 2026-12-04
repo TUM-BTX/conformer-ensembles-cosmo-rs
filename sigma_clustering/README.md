@@ -19,14 +19,14 @@ conformer, the kept conformer it was assigned to.
 
 ## What the code does
 
-- **Surface.** ORCA writes the surface segments in atomic units; they are converted to
+- Surface. ORCA writes the surface segments in atomic units; they are converted to
   Angstrom before use.
-- **Sigma profile.** The segment charge densities are averaged with the usual COSMO-RS
+- Sigma profile. The segment charge densities are averaged with the usual COSMO-RS
   radius of 0.5 A, and the segment areas are distributed on a grid from -0.030 to
   +0.029 e/A^2 in steps of 0.001 e/A^2.
-- **Similarity** of the profiles p and q of two conformers:
+- Similarity of the profiles p and q of two conformers:
   S = 1 - sum|p - q| / (sum p + sum q). S is 1 for identical profiles.
-- **Greedy clustering.** Conformers are taken from low to high energy. A conformer is
+- Greedy clustering. Conformers are taken from low to high energy. A conformer is
   removed if S >= 0.97 with a conformer kept before, so the lowest-energy conformer is
   always kept. The energy is the CENSO free energy for CRENSO and the r2SCAN-3c
   single-point energy for GNNImplicitSolvent.

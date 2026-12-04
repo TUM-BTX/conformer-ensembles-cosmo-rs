@@ -33,11 +33,11 @@ points at the gas-phase geometries. The results are in `COSMO_TZVP/`, `COSMO_TZV
 
 ## Notes
 
-- **Single atoms** (noble gases) are optimised in Cartesian coordinates (`BP-TZVP-COSMO-CART`,
+- Single atoms (noble gases) are optimised in Cartesian coordinates (`BP-TZVP-COSMO-CART`,
   `BP-TZVP-GAS-CART`), because TURBOMOLE cannot build internal coordinates for one atom.
   COSMOconf ships these methods but does not accept them in a job until they are registered:
   call `register_cart_methods()` on a copy of `cosmoconf_job_wrap.pl` and run that copy.
-- **Long names.** COSMOconf and TURBOMOLE fail on long file paths. We shortened molecule names
+- Long names. COSMOconf and TURBOMOLE fail on long file paths. We shortened molecule names
   longer than 80 characters (formula, number and a hash) before passing them as `--name`.
 
 ## Requirements
