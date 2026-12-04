@@ -36,7 +36,7 @@ RMSD_NM, ENERGY_KJMOL = 0.075, 2.0     # clustering thresholds (mdtraj works in 
 
 
 def starting_conformers(smiles):
-    """Molecule with explicit H and N_CONFS conformers; unassigned stereocentres get a random assignment."""
+    """Molecule with explicit H and N_CONFS conformers."""
     opts = StereoEnumerationOptions(tryEmbedding=False, onlyUnassigned=True, unique=True, maxIsomers=10)
     mol = random.Random(SEED).choice(list(EnumerateStereoisomers(Chem.MolFromSmiles(smiles), options=opts)))
     Chem.AssignStereochemistry(mol, cleanIt=True, force=True)

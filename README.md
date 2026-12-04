@@ -34,6 +34,8 @@ and the program versions we used.
    full CE or with the lowest-energy conformer only.
 6. [`ihb_coverage/`](ihb_coverage/): which intramolecular hydrogen bonds a molecule can form,
    and how many of them each ensemble contains.
+7. [`surrogate/`](surrogate/): surrogate models that predict the effect of the full CE against the
+   lowest-energy conformer from 2D descriptors, with the learning curve and the Gamma test.
 
 ## Quick start with CRENSO
 
